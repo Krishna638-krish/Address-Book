@@ -25,6 +25,7 @@ void create_contact(struct Contact *contact_details,int *contact_count)
         if (flag==0)//if the name valid,store the name in the structure
         {
             continue;
+            
         }  
           if(flag==1)
           {
